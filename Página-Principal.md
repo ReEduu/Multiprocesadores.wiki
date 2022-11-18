@@ -71,19 +71,19 @@ A continuación se muestran las distintas secciones:
   
 - Seleccionamos conectar --> Bastion. Ya que es una de las formas más sencillas de conectarse
 
-  ![SSH](./imgs/bastion_1.png)
+  ![SSH](https://github.com/ReEduu/Multiprocesadores/blob/main/Proyecto%20Final/imgs/bastion_1.png)
   
 - Si no tenemos ninguna instancia de Bastion creada entonces creamos una
 
-  ![SSH](./imgs/bastion.png)
+  ![SSH](https://github.com/ReEduu/Multiprocesadores/blob/main/Proyecto%20Final/imgs/bastion.png)
   
 - Esperamos a que se cree y nos podremos conectar a la VM introduciendo usuario y contraseña
 
-  ![SSH](./imgs/bastion_connect.png)
+  ![SSH](https://github.com/ReEduu/Multiprocesadores/blob/main/Proyecto%20Final/imgs/bastion_connect.png)
   
 - Nos abrirá otra pestaña con la terminal de Ubuntu
 
-  ![SSH](./imgs/consola.png)
+  ![SSH](https://github.com/ReEduu/Multiprocesadores/blob/main/Proyecto%20Final/imgs/consola.png)
   
 ## Subir los archivos a la VM
 
@@ -98,11 +98,11 @@ En este caso el origen es una carpeta de la PC local y el destino la VM, la cual
 
 Si no se conoce la ip publica, esta se encuentra en la página principal de la VM 
 
-![IP](./imgs/ip.png)
+![IP](https://github.com/ReEduu/Multiprocesadores/blob/main/Proyecto%20Final/imgs/ip.png)
 
 Una vez que el comando se ejecutó de forma correcta, los archivos se subirán
 
-![Subida](./imgs/subir_archivos.png)
+![Subida](https://github.com/ReEduu/Multiprocesadores/blob/main/Proyecto%20Final/imgs/subir_archivos.png)
 
 Si se requiere descargar los archivos generados en la VM, se ejecuta el mismo comando de forma inversa
 ```
@@ -110,7 +110,7 @@ scp -r ReEdu@20.83.188.43:~\Codigos C:\Users\ibmor\OneDrive\Documentos\lalo\Fina
 ```
 Una vez ejecutado se observa el proceso de descarga
 
-![Subida](./imgs/bajar_archivos.png)
+![Subida](https://github.com/ReEduu/Multiprocesadores/blob/main/Proyecto%20Final/imgs/bajar_archivos.png)
 
 ## Ejecutar actividades
 
@@ -134,17 +134,17 @@ Se ejecutó cada una de las actividades tanto en la máquina virtual como en la 
 
   - **PC**
     
-    ![Subida](./imgs/hello_pc.png)  
+    ![Subida](https://github.com/ReEduu/Multiprocesadores/blob/main/Proyecto%20Final/imgs/hello_pc.png)  
     
   - **VM**
   
-    ![Subida](./imgs/hello_azure.png)  
+    ![Subida](https://github.com/ReEduu/Multiprocesadores/blob/main/Proyecto%20Final/imgs/hello_azure.png)  
     
   - **SpeedUp**
 
     Los resultados del SpeedUp de la PC se muestran a continuación. 
        
-    ![Speedup](./imgs/1.png)  
+    ![Speedup](https://github.com/ReEduu/Multiprocesadores/blob/main/Proyecto%20Final/imgs/1.png)  
     
    
     
@@ -152,17 +152,17 @@ Se ejecutó cada una de las actividades tanto en la máquina virtual como en la 
   
   - **PC**
     
-    ![Subida](./imgs/integrall_parallel_pc.png)  
+    ![Subida](https://github.com/ReEduu/Multiprocesadores/blob/main/Proyecto%20Final/imgs/integrall_parallel_pc.png)  
     
   - **VM**
   
-    ![Subida](./imgs/integrall_parallel_azure.png)  
+    ![Subida](https://github.com/ReEduu/Multiprocesadores/blob/main/Proyecto%20Final/imgs/integrall_parallel_azure.png)  
     
   - **SpeedUp**
 
     Los resultados del SpeedUp de la PC se muestran a continuación. 
     
-    ![Speedup](./imgs/2.png)  
+    ![Speedup](https://github.com/ReEduu/Multiprocesadores/blob/main/Proyecto%20Final/imgs/2.png)  
   
 
 - Actividad 1.5
@@ -171,51 +171,51 @@ Se ejecutó cada una de las actividades tanto en la máquina virtual como en la 
 
   - **PC**
     
-    ![Subida](./imgs/euler_pc.png)  
+    ![Subida](https://github.com/ReEduu/Multiprocesadores/blob/main/Proyecto%20Final/imgs/euler_pc.png)  
     
   - **VM**
   
-    ![Subida](./imgs/euler_azure.png)  
+    ![Subida](https://github.com/ReEduu/Multiprocesadores/blob/main/Proyecto%20Final/imgs/euler_azure.png)  
     
   - **SpeedUp**
 
     Los resultados del SpeedUp de la PC se muestran a continuación. 
     
-    ![Speedup](./imgs/3.png)
+    ![Speedup](https://github.com/ReEduu/Multiprocesadores/blob/main/Proyecto%20Final/imgs/3.png)
     
     
   Euler (RAM)
 
   - **PC**
     
-    ![Subida](./imgs/euler_arr_pc.png)  
+    ![Subida](https://github.com/ReEduu/Multiprocesadores/blob/main/Proyecto%20Final/imgs/euler_arr_pc.png)  
     
   - **VM**
   
-    ![Subida](./imgs/euler_arr_azure.png)  
+    ![Subida](https://github.com/ReEduu/Multiprocesadores/blob/main/Proyecto%20Final/imgs/euler_arr_azure.png)  
     
   - **SpeedUp**
 
     Los resultados del SpeedUp de la PC se muestran a continuación. 
     
-    ![Speedup](./imgs/4.png)
+    ![Speedup](https://github.com/ReEduu/Multiprocesadores/blob/main/Proyecto%20Final/imgs/4.png)
     
   
 - Actividad 2.1
   
   - **PC**
     
-    ![Subida](./imgs/flip_pc.png)  
+    ![Subida](https://github.com/ReEduu/Multiprocesadores/blob/main/Proyecto%20Final/imgs/flip_pc.png)  
     
   - **VM**
   
-    ![Subida](./imgs/flip_azure.png)  
+    ![Subida](https://github.com/ReEduu/Multiprocesadores/blob/main/Proyecto%20Final/imgs/flip_azure.png)  
     
   - **SpeedUp**
 
     Los resultados del SpeedUp de la PC se muestran a continuación. 
     
-    ![Speedup](./imgs/5.png)  
+    ![Speedup](https://github.com/ReEduu/Multiprocesadores/blob/main/Proyecto%20Final/imgs/5.png)  
     
   
 - Actividad 2.2
@@ -224,34 +224,34 @@ Se ejecutó cada una de las actividades tanto en la máquina virtual como en la 
   
   - **PC**
     
-    ![Subida](./imgs/blurr_1_pc.png)  
+    ![Subida](https://github.com/ReEduu/Multiprocesadores/blob/main/Proyecto%20Final/imgs/blurr_1_pc.png)  
     
   - **VM**
   
-    ![Subida](./imgs/blurr_1_azure.png)  
+    ![Subida](https://github.com/ReEduu/Multiprocesadores/blob/main/Proyecto%20Final/imgs/blurr_1_azure.png)  
     
   - **SpeedUp**
 
     Los resultados del SpeedUp de la PC se muestran a continuación. 
     
-    ![Speedup](./imgs/6.png)  
+    ![Speedup](https://github.com/ReEduu/Multiprocesadores/blob/main/Proyecto%20Final/imgs/6.png)  
     
     
   Paralelizado 
   
   - **PC**
     
-    ![Subida](./imgs/blurr_2_pc.png)  
+    ![Subida](https://github.com/ReEduu/Multiprocesadores/blob/main/Proyecto%20Final/imgs/blurr_2_pc.png)  
     
   - **VM**
   
-    ![Subida](./imgs/blurr_2_azure.png)  
+    ![Subida](https://github.com/ReEduu/Multiprocesadores/blob/main/Proyecto%20Final/imgs/blurr_2_azure.png)  
     
   - **SpeedUp**
 
     Los resultados del SpeedUp de la PC se muestran a continuación. 
     
-    ![Speedup](./imgs/7.png)  
+    ![Speedup](https://github.com/ReEduu/Multiprocesadores/blob/main/Proyecto%20Final/imgs/7.png)  
     
 ## Resultados
 
