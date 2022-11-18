@@ -5,5 +5,5 @@ Este proyecto consistió en configurar Ubuntu en una máquina virtual de un serv
 A continuación se muestran las distintas secciones:
 
 - [Configuración y conexión](https://github.com/ReEduu/Multiprocesadores/wiki/Configuraci%C3%B3n-de-VM)
-- [Ejecución]()
+- [Ejecución](https://github.com/ReEduu/Multiprocesadores/wiki/Ejecuci%C3%B3n)
 - [Resultados y conclusión]()
