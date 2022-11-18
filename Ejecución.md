@@ -1,4 +1,4 @@
-## Ejecución de las actividades
+## Características de los equipos
 
 Se ejecutó cada una de las actividades tanto en la máquina virtual como en la computadora personal. A continuación se mencionan las caracteristicas de cada una  
 
