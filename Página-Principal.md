@@ -112,7 +112,7 @@ Una vez ejecutado se observa el proceso de descarga
 
 ![Subida](https://github.com/ReEduu/Multiprocesadores/blob/main/Proyecto%20Final/imgs/bajar_archivos.png)
 
-## Ejecutar actividades
+## Ejecución de las actividades
 
 Se ejecutó cada una de las actividades tanto en la máquina virtual como en la computadora personal. A continuación se mencionan las caracteristicas de cada una  
 
@@ -130,7 +130,7 @@ Se ejecutó cada una de las actividades tanto en la máquina virtual como en la 
   - Windows
   
 
-- Actividad 1.3
+- ### Actividad 1.3
 
   - **PC**
     
