@@ -6,4 +6,4 @@ A continuación se muestran las distintas secciones:
 
 - [Configuración y conexión](https://github.com/ReEduu/Multiprocesadores/wiki/Configuraci%C3%B3n-de-VM)
 - [Ejecución](https://github.com/ReEduu/Multiprocesadores/wiki/Ejecuci%C3%B3n)
-- [Resultados y conclusión]()
+- [Resultados y conclusión](https://github.com/ReEduu/Multiprocesadores/wiki/Resultados-y-conclusi%C3%B3n)
