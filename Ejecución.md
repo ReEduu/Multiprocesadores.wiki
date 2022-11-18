@@ -16,7 +16,7 @@ Se ejecutó cada una de las actividades tanto en la máquina virtual como en la 
   - Windows
   
 
-- ### Actividad 1.3
+- ## Actividad 1.3
 
   - **PC**
     
@@ -34,7 +34,7 @@ Se ejecutó cada una de las actividades tanto en la máquina virtual como en la 
     
    
     
-- ### Actividad 1.4
+- ## Actividad 1.4
   
   - **PC**
     
@@ -51,7 +51,7 @@ Se ejecutó cada una de las actividades tanto en la máquina virtual como en la 
     ![Speedup](https://github.com/ReEduu/Multiprocesadores/blob/main/Proyecto%20Final/imgs/2.png)  
   
 
-- ### Actividad 1.5
+- ## Actividad 1.5
   
   Euler (Disco duro)
 
@@ -87,7 +87,7 @@ Se ejecutó cada una de las actividades tanto en la máquina virtual como en la 
     ![Speedup](https://github.com/ReEduu/Multiprocesadores/blob/main/Proyecto%20Final/imgs/4.png)
     
   
-- ### Actividad 2.1
+- ## Actividad 2.1
   
   - **PC**
     
@@ -104,7 +104,7 @@ Se ejecutó cada una de las actividades tanto en la máquina virtual como en la 
     ![Speedup](https://github.com/ReEduu/Multiprocesadores/blob/main/Proyecto%20Final/imgs/5.png)  
     
   
-- ### Actividad 2.2
+- ## Actividad 2.2
   
   Sin paralelizar 
   
