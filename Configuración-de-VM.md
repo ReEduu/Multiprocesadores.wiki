@@ -1,16 +1,3 @@
-# Configuración de VM en Azure
-
-
-
-* Configuración
-* Conexión con la VM
-* Actividad 1.3
-* Actividad 1.4
-* Actividad 1.5
-* Actividad 2.1
-* Actividad 2.2
-* Resultados
-* Conclusión
 
 ## Configuración de VM en Azure
 
